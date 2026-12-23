@@ -1,9 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Mon Sep 22 14:42:51 2025
 
-@author: user
-"""
 import pandas as pd 
 import numpy as nd 
 import seaborn as sns 
@@ -16,7 +11,7 @@ warnings.filterwarnings("ignore")
 
 # prepar  the data 
 # load  csv data from panda
-data=pd.read_csv(r"C:\Users\user\Desktop\zara\electric_vehicles_spec_2025.csv.csv")
+data=pd.read_csv(r"C:\Users\user\Desktop\electric_vehicles_spec_2025.csv.csv")
 
  
 print(data.info())
